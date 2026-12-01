@@ -246,5 +246,36 @@
       "max_drawdown_3y_pct": -18.79
     },
     "taxable": "Yes \u2014 Indian mutual-fund taxation (LTCG 12.5% > \u20b91.25L / STCG 20% for equity; slab-rate for debt-heavy underlying schemes)"
+  },
+  {
+    "snapshot_month": "2026-10",
+    "window_start": "2023-10-31",
+    "window_end": "2026-10-30",
+    "years": 3.0,
+    "trading_days": 739,
+    "rf_rate_pct": 7.0,
+    "benchmark_name": "S&P BSE 500",
+    "portfolio": {
+      "starting_nav_index": 118.4234,
+      "ending_nav_index": 162.6427,
+      "cumulative_return_pct": 37.34,
+      "trailing_3y_return_pct": 11.16,
+      "volatility_3y_pct": 11.43,
+      "sharpe_ratio_3y": 0.36,
+      "beta_3y": 0.78,
+      "correlation_3y": 0.97,
+      "jensens_alpha_3y_pct": 2.15,
+      "max_drawdown_3y_pct": -14.34
+    },
+    "benchmark": {
+      "starting_nav_index": 113.6768,
+      "ending_nav_index": 149.6006,
+      "cumulative_return_pct": 31.6,
+      "trailing_3y_return_pct": 9.59,
+      "volatility_3y_pct": 14.29,
+      "sharpe_ratio_3y": 0.18,
+      "max_drawdown_3y_pct": -18.79
+    },
+    "taxable": "Yes \u2014 Indian mutual-fund taxation (LTCG 12.5% > \u20b91.25L / STCG 20% for equity; slab-rate for debt-heavy underlying schemes)"
   }
 ]
