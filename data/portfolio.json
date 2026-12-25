@@ -1,6 +1,6 @@
 {
   "inception_date": "2023-02-02",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-24",
   "fund_names": {
     "INF109K012B0": "ICICI Pru Balanced Advantage",
     "INF789F01VE6": "UTI Multi Asset Allocation",
@@ -4783,28 +4783,38 @@
       "date": "2026-12-22",
       "portfolio": 172.7855,
       "benchmark": 162.6718
+    },
+    {
+      "date": "2026-12-23",
+      "portfolio": 173.2814,
+      "benchmark": 163.1591
+    },
+    {
+      "date": "2026-12-24",
+      "portfolio": 172.2966,
+      "benchmark": 161.9218
     }
   ],
   "metrics": {
     "rf_rate_pct": 7.0,
-    "days_elapsed": 1419,
-    "current_portfolio_index": 172.79,
-    "current_benchmark_index": 162.67,
-    "cumulative_return_pct": 72.79,
-    "benchmark_cumulative_pct": 62.67,
-    "portfolio_annualised_pct": 15.1,
-    "benchmark_annualised_pct": 13.33,
-    "portfolio_std_dev_pct": 10.66,
-    "benchmark_std_dev_pct": 13.41,
-    "portfolio_volatility_pct": 10.66,
-    "benchmark_volatility_pct": 13.41,
-    "portfolio_sharpe": 0.76,
-    "benchmark_sharpe": 0.47,
+    "days_elapsed": 1421,
+    "current_portfolio_index": 172.3,
+    "current_benchmark_index": 161.92,
+    "cumulative_return_pct": 72.3,
+    "benchmark_cumulative_pct": 61.92,
+    "portfolio_annualised_pct": 15.0,
+    "benchmark_annualised_pct": 13.18,
+    "portfolio_std_dev_pct": 10.65,
+    "benchmark_std_dev_pct": 13.4,
+    "portfolio_volatility_pct": 10.65,
+    "benchmark_volatility_pct": 13.4,
+    "portfolio_sharpe": 0.75,
+    "benchmark_sharpe": 0.46,
     "portfolio_max_drawdown_pct": -14.34,
     "benchmark_max_drawdown_pct": -18.79,
     "drawdown_ratio": 0.76,
-    "jensens_alpha_pct": 3.24,
-    "alpha_pct": 10.11,
+    "jensens_alpha_pct": 3.26,
+    "alpha_pct": 10.37,
     "beta": 0.77,
     "correlation": 0.97
   }
